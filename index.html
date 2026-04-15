@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html class="dark" lang="uz">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Manrope:wght@200;400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+          tailwind.config = {
+            darkMode: "class",
+            theme: {
+              extend: {
+                "colors": {
+                        "surface-container-highest": "#353534",
+                        "on-tertiary-container": "#715d00",
+                        "primary": "#dbfcff",
+                        "tertiary": "#fff5de",
+                        "surface-bright": "#393939",
+                        "on-tertiary-fixed": "#231b00",
+                        "primary-fixed": "#7df4ff",
+                        "surface-container": "#201f1f",
+                        "on-secondary-container": "#480064",
+                        "on-primary-fixed-variant": "#004f54",
+                        "surface": "#131313",
+                        "tertiary-fixed-dim": "#eac324",
+                        "surface-tint": "#00dbe9",
+                        "on-secondary": "#520071",
+                        "secondary-fixed-dim": "#ebb2ff",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#002022",
+                        "primary-fixed-dim": "#00dbe9",
+                        "surface-variant": "#353534",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-fixed": "#320047",
+                        "tertiary-fixed": "#ffe179",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-container": "#006970",
+                        "on-surface": "#e5e2e1",
+                        "on-tertiary-fixed-variant": "#554500",
+                        "tertiary-container": "#fed639",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-surface-variant": "#b9cacb",
+                        "secondary": "#ebb2ff",
+                        "surface-dim": "#131313",
+                        "on-tertiary": "#3b2f00",
+                        "primary-container": "#00f0ff",
+                        "secondary-fixed": "#f8d8ff",
+                        "outline": "#849495",
+                        "outline-variant": "#3b494b",
+                        "on-background": "#e5e2e1",
+                        "secondary-container": "#ce5dff",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-fixed-variant": "#74009f",
+                        "on-primary": "#00363a",
+                        "inverse-surface": "#e5e2e1",
+                        "inverse-primary": "#006970",
+                        "on-error": "#690005",
+                        "error": "#ffb4ab",
+                        "surface-container-low": "#1c1b1b",
+                        "background": "#131313"
+                },
+                "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                },
+                "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Space Grotesk"]
+                }
+              },
+            },
+          }
+        </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Manrope', sans-serif;
+            overflow-x: hidden;
+        }
+        .mesh-gradient {
+            background: radial-gradient(at 0% 0%, rgba(219, 252, 255, 0.05) 0px, transparent 50%),
+                        radial-gradient(at 100% 100%, rgba(235, 178, 255, 0.05) 0px, transparent 50%);
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="mesh-gradient">
+<nav class="fixed top-0 w-full z-50 bg-[#1c1b1b]/60 backdrop-blur-xl border-b border-[#3b494b]/20 shadow-[0_0_40px_rgba(0,219,233,0.05)] flex justify-between items-center px-8 h-20">
+    <div class="text-xl font-bold tracking-[0.2em] text-[#dbfcff] font-['Space_Grotesk'] uppercase">SIROJIDDIN_MUKHIDDINOV</div>
+    <div class="hidden md:flex gap-12 items-center">
+        <a class="font-['Space_Grotesk'] tracking-tighter uppercase text-[#dbfcff]/60 hover:text-[#dbfcff] transition-all duration-300" href="#">ARXIV</a>
+        <a class="font-['Space_Grotesk'] tracking-tighter uppercase text-[#dbfcff]/60 hover:text-[#dbfcff] transition-all duration-300" href="#">TO'PLAM</a>
+        <a class="font-['Space_Grotesk'] tracking-tighter uppercase text-[#dbfcff]/60 hover:text-[#dbfcff] transition-all duration-300" href="#">LABORATORIYA</a>
+        <a class="font-['Space_Grotesk'] tracking-tighter uppercase text-[#dbfcff]/60 hover:text-[#dbfcff] transition-all duration-300" href="#">XUSUSIYATLAR</a>
+    </div>
+    <div class="flex items-center gap-6">
+        <div class="relative group">
+            <span class="material-symbols-outlined text-[#dbfcff] cursor-pointer hover:bg-[#dbfcff]/10 p-2 transition-all duration-300">shopping_cart</span>
+        </div>
+        <div class="relative group">
+            <span class="material-symbols-outlined text-[#dbfcff] cursor-pointer hover:bg-[#dbfcff]/10 p-2 transition-all duration-300">account_circle</span>
+        </div>
+    </div>
+</nav>
+
+<main class="pt-20">
+    <section class="relative min-h-[921px] flex flex-col items-center justify-center px-8 overflow-hidden">
+        <div class="absolute inset-0 z-0 pointer-events-none opacity-20">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-primary-fixed-dim blur-[120px]"></div>
+        </div>
+        <div class="relative z-10 w-full max-w-7xl grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-6 space-y-8">
+                <div class="inline-block px-4 py-1 glass border border-outline-variant/20">
+                    <span class="text-secondary font-label tracking-[0.2em] text-xs uppercase">MANBA: TIZIM_01</span>
+                </div>
+                <h1 class="font-headline text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-on-surface leading-none">
+                    YUQORI <br/> ANIQLIK. <br/> <span class="text-primary-fixed-dim">KELAJAK IDEALI.</span>
+                </h1>
+                <p class="text-on-surface-variant text-lg md:text-xl font-body max-w-lg leading-relaxed">
+                    Sintetik dizayn cho'qqisi. An'analarni inkor etuvchi monolit shaklda mukammallikning yangi standartini his eting.
+                </p>
+                <div class="flex flex-wrap gap-6 pt-4">
+                    <button class="bg-primary-container text-on-primary-container px-10 py-5 font-headline font-bold tracking-widest text-sm uppercase hover:shadow-[0_0_30px_rgba(0,219,233,0.3)] transition-all duration-300 group flex items-center gap-3">
+                        TO'PLAMNI KO'RISH
+                        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                    </button>
+                    <button class="glass border border-outline-variant/40 text-primary px-10 py-5 font-headline font-bold tracking-widest text-sm uppercase hover:bg-white/5 transition-all">
+                        TEXNIK XUSUSIYATLAR
+                    </button>
+                </div>
+            </div>
+            <div class="lg:col-span-6 relative aspect-square text-center">
+                <div class="absolute inset-0 bg-gradient-to-tr from-secondary/10 to-primary/10 rounded-full blur-3xl opacity-30 animate-pulse"></div>
+                <img class="relative z-10 w-full h-full object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpfO5YmZfBe4oP8vmWKQnvxCZ23cPxuh9LHW_Ts_HtUGAafrKtEyFgTrUMx8qAPGfiV9jecwxIjJ9W5GYCtgRKOM8I9k3GhoLIdpSk4J5UTL19EM8aiwVOLj1Zqk4jB4d3TIkfC94isyWC6fxkN63JJG8s9xj2eQt_dZwckarpLzQ7STQXXix4-pE_RRWD9dUMpV9UMUavnGUSWI5WbbE9ddMk5PSRxDY8Sdn-c6Ja9acgrB5lpo0mC0Aa448fOzxtRxEU7yweJfhu" alt="3D Model"/>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 bg-surface-container-low relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col items-center text-center mb-24">
+                <span class="text-primary font-label tracking-[0.4em] text-xs uppercase mb-4">MUHANDISLIK PROTOKOLLARI</span>
+                <h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-on-surface uppercase">SINTETIK YADRO TEXNOLOGIYASI</h2>
+                <div class="w-24 h-1 bg-primary-fixed-dim mt-6"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-1px bg-outline-variant/10">
+                <div class="glass p-12 space-y-8 border border-outline-variant/20 hover:bg-surface-container-high transition-colors duration-500 group">
+                    <div class="w-16 h-16 glass flex items-center justify-center mb-10 group-hover:shadow-[0_0_20px_rgba(0,219,233,0.2)]">
+                        <span class="material-symbols-outlined text-primary text-3xl">memory</span>
+                    </div>
+                    <h3 class="font-headline text-2xl font-bold tracking-tight text-on-surface uppercase">Kvant Protsessor</h3>
+                    <p class="text-on-surface-variant font-body text-sm leading-relaxed">
+                        Foydalanuvchi niyatini bajarishdan oldin bashorat qiluvchi sub-atomik neyron yo'llari orqali hisoblash tezligi.
+                    </p>
+                </div>
+                <div class="glass p-12 space-y-8 border border-outline-variant/20 hover:bg-surface-container-high transition-colors duration-500 group md:translate-y-8">
+                    <div class="w-16 h-16 glass flex items-center justify-center mb-10 group-hover:shadow-[0_0_20px_rgba(235,178,255,0.2)]">
+                        <span class="material-symbols-outlined text-secondary text-3xl">shield</span>
+                    </div>
+                    <h3 class="font-headline text-2xl font-bold tracking-tight text-on-surface uppercase">Metall Qotishma Qobiq</h3>
+                    <p class="text-on-surface-variant font-body text-sm leading-relaxed">
+                        Noyob sintetiklardan tayyorlangan, buzilmas strukturaviy butunlikni ta'minlovchi molekulyar bog'langan shassi.
+                    </p>
+                </div>
+                <div class="glass p-12 space-y-8 border border-outline-variant/20 hover:bg-surface-container-high transition-colors duration-500 group">
+                    <div class="w-16 h-16 glass flex items-center justify-center mb-10 group-hover:shadow-[0_0_20px_rgba(255,255,255,0.2)]">
+                        <span class="material-symbols-outlined text-white text-3xl">ac_unit</span>
+                    </div>
+                    <h3 class="font-headline text-2xl font-bold tracking-tight text-on-surface uppercase">Sub-Zero Sovutish</h3>
+                    <p class="text-on-surface-variant font-body text-sm leading-relaxed">
+                        Ekstremal ish yuklamalari paytida eng yuqori unumdorlikni ta'minlovchi suyuq geliy termal regulyatorlari.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            <div class="glass border border-outline-variant/20 p-10 flex flex-col justify-between hover:border-primary/40 transition-all">
+                <div>
+                    <span class="font-label text-xs tracking-widest text-on-surface-variant uppercase block mb-8">V.01 RELIZ</span>
+                    <h4 class="font-headline text-3xl font-bold text-on-surface mb-2">BAZAVIY UNIT</h4>
+                    <div class="text-primary text-4xl font-headline font-bold mb-10">$1,299</div>
+                    <ul class="space-y-4 mb-12">
+                        <li class="flex items-center gap-3 text-on-surface-variant text-sm"><span class="material-symbols-outlined text-primary text-lg">check</span> Standart Yadro</li>
+                        <li class="flex items-center gap-3 text-on-surface-variant text-sm"><span class="material-symbols-outlined text-primary text-lg">check</span> Kompozit Qoplama</li>
+                        <li class="flex items-center gap-3 text-on-surface-variant text-sm"><span class="material-symbols-outlined text-primary text-lg">check</span> 1 Yillik Yordam</li>
+                    </ul>
+                </div>
+                <button class="w-full py-4 border border-outline-variant text-on-surface font-headline font-bold tracking-widest text-xs uppercase hover:bg-white/5 transition-all">BUYURTMA BERISH</button>
+            </div>
+            <div class="relative bg-surface-container-high border-2 border-primary p-10 flex flex-col justify-between shadow-[0_0_60px_rgba(0,219,233,0.1)] scale-105 z-10">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary text-on-primary-container font-label text-[10px] px-6 py-1 tracking-[0.3em] font-bold uppercase">ENG OPTIMAL</div>
+                <div>
+                    <span class="font-label text-xs tracking-widest text-primary uppercase block mb-8">TIZIM_ELITE</span>
+                    <h4 class="font-headline text-3xl font-bold text-on-surface mb-2">ELITE PROTOKOL</h4>
+                    <div class="text-primary text-4xl font-headline font-bold mb-10">$2,499</div>
+                    <ul class="space-y-4 mb-12">
+                        <li class="flex items-center gap-3 text-on-surface text-sm font-semibold"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Murakkab Neyron Dvigateli</li>
+                        <li class="flex items-center gap-3 text-on-surface text-sm font-semibold"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Titanli Qobiq</li>
+                        <li class="flex items-center gap-3 text-on-surface text-sm font-semibold"><span class="material-symbols-outlined text-primary text-lg">check_circle</span> Multi-Tizimli Sinxronizatsiya</li>
+                    </ul>
+                </div>
+                <button class="w-full py-5 bg-primary text-on-primary font-headline font-bold tracking-widest text-xs uppercase hover:brightness-110 transition-all">TIZIMNI YANGILASH</button>
+            </div>
+            <div class="glass border border-outline-variant/20 p-10 flex flex-col justify-between hover:border-secondary/40 transition-all">
+                <div>
+                    <span class="font-label text-xs tracking-widest text-secondary-fixed-dim uppercase block mb-8">ULTIMATE_SIG</span>
+                    <h4 class="font-headline text-3xl font-bold text-on-surface mb-2">MAXSUS SPEC</h4>
+                    <div class="text-secondary text-4xl font-headline font-bold mb-10">$5,999</div>
+                    <ul class="space-y-4 mb-12">
+                        <li class="flex items-center gap-3 text-on-surface-variant text-sm"><span class="material-symbols-outlined text-secondary text-lg">star</span> Prototip Sintetik Yadro</li>
+                        <li class="flex items-center gap-3 text-on-surface-variant text-sm"><span class="material-symbols-outlined text-secondary text-lg">star</span> Obsidian Ko'zgu Qoplamasi</li>
+                        <li class="flex items-center gap-3 text-on-surface-variant text-sm"><span class="material-symbols-outlined text-secondary text-lg">star</span> Umrbod Kirish Huquqi</li>
+                    </ul>
+                </div>
+                <button class="w-full py-4 border border-secondary text-secondary font-headline font-bold tracking-widest text-xs uppercase hover:bg-secondary/10 transition-all">LAB BILAN BOG'LANISH</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 px-8 bg-surface-container-lowest">
+        <div class="max-w-4xl mx-auto text-center space-y-12">
+            <h3 class="font-headline text-2xl tracking-widest text-on-surface uppercase">MONOLITH TARMOG'IGA QO'SHILING</h3>
+            <div class="relative max-w-xl mx-auto">
+                <input class="w-full bg-transparent border-b-2 border-outline-variant focus:border-primary focus:ring-0 transition-all text-on-surface font-body p-4 text-center placeholder:text-outline-variant/40 tracking-widest" placeholder="SHIFRLANGAN_EMAIL_MANZILI" type="email"/>
+                <button class="absolute right-0 bottom-4 text-primary group">
+                    <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+                </button>
+            </div>
+            <p class="font-label text-[10px] text-outline-variant tracking-[0.2em]">KIRISH ORQALI SIZ PROTOKOL SHIFRLASH SHARTLARIGA ROZILIK BERASIZ.</p>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-[#131313] w-full py-12 border-t border-[#3b494b]/10 flex flex-col md:flex-row justify-between items-center px-12">
+    <div class="text-[#ebb2ff] font-bold font-['Space_Grotesk'] text-[10px] tracking-[0.1em] uppercase mb-8 md:mb-0">SIROJIDDIN_MUKHIDDINOV</div>
+    <div class="flex gap-8 mb-8 md:mb-0">
+        <a class="font-['Manrope'] text-[10px] tracking-[0.1em] uppercase text-white/40 hover:text-[#dbfcff] transition-colors" href="#">PROTOKOL</a>
+        <a class="font-['Manrope'] text-[10px] tracking-[0.1em] uppercase text-white/40 hover:text-[#dbfcff] transition-colors" href="#">SHIFRLASH</a>
+        <a class="font-['Manrope'] text-[10px] tracking-[0.1em] uppercase text-white/40 hover:text-[#dbfcff] transition-colors" href="#">TERMINAL</a>
+    </div>
+    <div class="text-[#ebb2ff] font-['Manrope'] text-[10px] tracking-[0.1em] uppercase opacity-50">
+        © 2077 MONOLITH HEAVY INDUSTRIES. BARCHA HUQUQLAR HIMOYALANGAN.
+    </div>
+</footer>
+</body>
+</html>
